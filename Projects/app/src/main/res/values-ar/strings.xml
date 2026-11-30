@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+        <string name="title_basics">1. أساسيات الحاسوب</string>
+        <string name="desc_basics">الحاسوب جهاز إلكتروني يستقبل البيانات ويعالجها ويخزن المعلومات وينتج المخرجات.\nتُستخدم الحواسيب في التعليم والأعمال والاتصالات والعديد من المجالات الأخرى.</string>
+        <string name="main_components">المكونات الرئيسية</string>
+        <string name="hardware">1. الأجهزة المادية: الأجزاء الملموسة للحاسوب، مثل لوحة المفاتيح والفأرة والشاشة.</string>
+        <string name="software">2. البرمجيات: البرامج والتطبيقات التي تخبر الحاسوب بما يجب عليه فعله.</string>
+        <string name="title_programming">2. أساسيات البرمجة</string>
+        <string name="desc_programming">البرمجة هي عملية كتابة التعليمات التي تخبر الحاسوب بكيفية تنفيذ مهام محددة.\nيستخدم المبرمجون لغات مثل Java وPython وC++ لإنشاء التطبيقات وحل المشكلات.</string>
+        <string name="basic_concepts">المفاهيم الأساسية</string>
+        <string name="concept_details">المتغيرات: تخزن البيانات.\nالشروط: تتخذ القرارات.\nالحلقات: تكرر التعليمات.\nالدوال: كتل برمجية قابلة لإعادة الاستخدام.</string>
+        <string name="title_networks">3. شبكات الحاسوب</string>
+        <string name="desc_networks">شبكة الحاسوب هي مجموعة من حاسوبين أو أكثر وأجهزة متصلة معاً لمشاركة المعلومات والموارد.\n\nتُستخدم الشبكات لمشاركة الملفات والطابعات واتصالات الإنترنت.</string>
+        <string name="main_concepts">المفاهيم الرئيسية</string>
+        <string name="network_types">LAN: الشبكة المحلية\nWAN: الشبكة واسعة النطاق</string>
+        <string name="network_devices">Router: جهاز التوجيه الذي يربط الشبكات المختلفة\nSwitch: المحول الذي يربط الأجهزة داخل الشبكة</string>
+</resources>

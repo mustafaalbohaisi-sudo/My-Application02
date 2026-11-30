@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="mustafa">mustafa</string>
+    <string name="hello_evreyone">Hello_evreyone</string>
+    <string name="donate">Donate</string>
+    <string name="seek">Seek</string>
+    <string name="history">History</string>
+    <string name="hello">Hello World!</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="cancel">Cancel</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="title_basics">1. Computer Basics</string>
+    <string name="desc_basics">A computer is an electronic device that receives data, processes it, stores information, and produces output.\nComputers are used in education, business, communication, and many other fields.</string>
+    <string name="main_components">Main Components</string>
+    <string name="hardware">1. Hardware: The physical parts of a computer, such as the keyboard, mouse, and monitor.</string>
+    <string name="software">2. Software: Programs and applications that tell the computer what to do.</string>
+    <string name="title_programming">2. Programming Fundamentals</string>
+    <string name="desc_programming">Programming is the process of writing instructions that tell a computer how to perform specific tasks.\nProgrammers use programming languages such as Java, Python, and C++ to create applications and solve problems.</string>
+    <string name="basic_concepts">Basic Concepts</string>
+    <string name="concept_details">Variables: Store data.\nConditions: Make decisions.\nLoops: Repeat instructions.\nFunctions: Reusable code blocks.</string>
+    <string name="title_networks">3. Computer Networks</string>
+    <string name="desc_networks">A computer network is a group of two or more computers and devices connected together to share information and resources.\n\nNetworks are used to share files, printers, and internet connections.</string>
+    <string name="main_concepts">Main Concepts</string>
+    <string name="network_types">LAN: Local Area Network\nWAN: Wide Area Network</string>
+    <string name="network_devices">Router: Connects different networks\nSwitch: Connects devices within a network</string>
+</resources>

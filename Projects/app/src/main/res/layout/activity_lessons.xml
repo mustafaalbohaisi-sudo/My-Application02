@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8F5FF"
+    android:fillViewport="true"
+    tools:context=".LessonsActivity">
+
+    <LinearLayout
+        android:id="@+id/lessonsContent"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layoutDirection="ltr"
+        android:layout_marginTop="5dp"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/txtTitleBasics"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/title_basics"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#512DA8"
+            android:gravity="start"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:id="@+id/txtDescBasics"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/desc_basics"
+            android:textSize="17sp"
+            android:textColor="#333333"
+            android:lineSpacingExtra="6dp"
+            android:gravity="start"
+            android:layout_marginBottom="20dp" />
+
+        <TextView
+            android:id="@+id/txtMainComponents"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/main_components"
+            android:textSize="19sp"
+            android:textStyle="bold"
+            android:textColor="#512DA8"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:id="@+id/txtHardware"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/hardware"
+            android:textSize="16sp"
+            android:textColor="#333333"
+            android:lineSpacingExtra="5dp"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:id="@+id/txtSoftware"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/software"
+            android:textSize="16sp"
+            android:textColor="#333333"
+            android:lineSpacingExtra="5dp"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:id="@+id/txtTitleProgramming"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/title_programming"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#512DA8"
+            android:gravity="start"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:id="@+id/txtDescProgramming"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/desc_programming"
+            android:textSize="17sp"
+            android:textColor="#333333"
+            android:lineSpacingExtra="6dp"
+            android:gravity="start"
+            android:layout_marginBottom="20dp" />
+
+        <TextView
+            android:id="@+id/txtBasicConcepts"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/basic_concepts"
+            android:textSize="19sp"
+            android:textStyle="bold"
+            android:textColor="#512DA8"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:id="@+id/txtConceptDetails"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/concept_details"
+            android:textSize="15sp"
+            android:textColor="#333333"
+            android:lineSpacingExtra="5dp"
+            android:layout_marginBottom="20dp" />
+        <TextView
+            android:id="@+id/txtTitleNetworks"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/title_networks"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#512DA8"
+            android:gravity="start"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:id="@+id/txtDescNetworks"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/desc_networks"
+            android:textSize="17sp"
+            android:textColor="#333333"
+            android:lineSpacingExtra="6dp"
+            android:layout_marginBottom="20dp" />
+
+        <TextView
+            android:id="@+id/txtMainConcepts"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/main_concepts"
+            android:textSize="19sp"
+            android:textStyle="bold"
+            android:textColor="#512DA8"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:id="@+id/txtNetworkTypes"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/network_types"
+            android:textSize="16sp"
+            android:textColor="#333333"
+            android:lineSpacingExtra="6dp"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:id="@+id/txtNetworkDevices"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/network_devices"
+            android:textSize="16sp"
+            android:textColor="#333333"
+            android:lineSpacingExtra="6dp"
+            android:layout_marginBottom="20dp" />
+    </LinearLayout>
+
+</ScrollView>

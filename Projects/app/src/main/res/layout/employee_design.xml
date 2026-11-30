@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/rv_item"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+
+
+<de.hdodenhof.circleimageview.CircleImageView
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        android:id="@+id/profile_img"
+        android:layout_width="96dp"
+        android:layout_height="96dp"
+        android:src="@drawable/profile_image"
+        app:civ_border_width="2dp"
+        app:civ_border_color="@color/white"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentTop="true"
+        android:layout_margin="10dp"/>
+
+    <TextView
+        android:id="@+id/tv_person_name"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:layout_toRightOf="@+id/profile_img"
+        android:layout_margin="12dp"
+        android:text="mmmmmmmmmmmmmmmmmmmmmmmm"
+        android:textColor="@color/black"
+        android:textSize="17sp"
+        />
+
+    <RatingBar
+        android:id="@+id/rating"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_toRightOf="@+id/profile_img"
+        android:layout_below="@+id/tv_person_name"
+        android:numStars="5"
+        android:rating="3"
+        android:stepSize="@integer/material_motion_duration_long_1"
+        />
+
+    <TextView
+        android:id="@+id/tv_price"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="400 sar"
+        android:textColor="@color/green"
+        android:layout_below="@+id/rating"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:layout_toRightOf="@+id/profile_img"
+        />
+
+    <TextView
+        android:id="@+id/tv_hour_price"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="+ vat 70 sar"
+        android:textColor="@color/green"
+        android:layout_below="@+id/rating"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:layout_alignParentRight="true"
+        android:layout_marginRight="20dp"
+        android:layout_marginTop="2dp"
+        />
+
+    <Button
+        android:id="@+id/bt_nego"
+        android:layout_width="140dp"
+        android:layout_height="50dp"
+        android:text="Negotiate"
+        android:backgroundTint="@color/white"
+        android:textColor="@color/black"
+        android:layout_below="@+id/tv_price"
+        android:textSize="20sp"
+        android:layout_marginTop="10dp"
+        android:layout_toRightOf="@+id/profile_img"
+        />
+
+    <Button
+        android:id="@+id/bt_deal"
+        android:layout_width="120dp"
+        android:layout_height="50dp"
+        android:text="Deal"
+        android:backgroundTint="@color/green"
+        android:textColor="@color/white"
+        android:layout_below="@+id/tv_hour_price"
+        android:textSize="20sp"
+        android:layout_alignParentRight="true"
+        android:layout_marginRight="20dp"
+        android:layout_marginTop="10dp"
+        />
+
+
+    
+</RelativeLayout>
